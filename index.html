@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://zacode-tech.github.io/doceria-familia-portugal/">
 <meta property="og:image" content="https://zacode-tech.github.io/doceria-familia-portugal/assets/mesa-festa.webp">
 <meta name="theme-color" content="#4a1020">
-<link rel="icon" href="assets/bolo.webp">
+<link rel="icon" href="assets/hero-bolo.webp">
 <style>
 @font-face {
   font-family: 'Fraunces';
@@ -184,7 +184,7 @@ h2.titulo em{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose2
 
 /* bolos sticky scrub */
 .bolos{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,80px);align-items:start}
-.bolos .foto{position:sticky;top:96px;border-radius:28px;overflow:clip;box-shadow:0 34px 70px rgba(74,16,32,.28)}
+.bolos .foto{position:sticky;top:96px;border-radius:28px;overflow:clip;background:#f7ead9;box-shadow:0 34px 70px rgba(74,16,32,.28)}
 .bolos .foto img{width:100%;height:min(72vh,640px);object-fit:cover;transform:scale(1.14);will-change:transform}
 .bolos .foto .selo{position:absolute;left:18px;bottom:18px;padding:12px 20px;border-radius:16px;background:rgba(74,16,32,.5);
   backdrop-filter:blur(14px);border:1px solid var(--borda);color:var(--creme);font-family:'Fraunces',serif;font-style:italic}
@@ -201,7 +201,7 @@ h2.titulo em{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose2
 .hsticky{position:sticky;top:0;height:100svh;overflow:clip;display:flex;flex-direction:column;justify-content:center;padding:84px 0 30px}
 .hsticky .cab{max-width:1180px;margin:0 auto;width:100%;padding:0 24px}
 .htrilho{display:flex;gap:26px;padding:34px max(24px,calc((100vw - 1180px)/2)) 10px;width:max-content;will-change:transform}
-.hcard{position:relative;width:min(430px,78vw);border-radius:26px;overflow:clip;box-shadow:0 30px 60px rgba(74,16,32,.26);flex:none;background:var(--vinho)}
+.hcard{position:relative;width:min(430px,78vw);border-radius:26px;overflow:clip;box-shadow:0 30px 60px rgba(74,16,32,.26);flex:none;background:#f7ead9}
 .hcard img{width:100%;height:400px;object-fit:cover;transition:transform 1.1s var(--ease)}
 .hcard:hover img{transform:scale(1.07)}
 .hcard .txt{position:absolute;inset:auto 0 0 0;padding:70px 26px 24px;color:var(--creme);
@@ -231,7 +231,7 @@ h2.titulo em{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose2
 .flip{height:440px;cursor:pointer}
 .flip .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s var(--ease)}
 .flip:hover .in,.flip.virado .in{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;border-radius:26px;overflow:clip;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 28px 56px rgba(74,16,32,.24)}
+.face{position:absolute;inset:0;border-radius:26px;overflow:clip;background:#f7ead9;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 28px 56px rgba(74,16,32,.24)}
 .face.frente img{width:100%;height:100%;object-fit:cover}
 .face.frente .rot{position:absolute;left:0;right:0;bottom:0;padding:64px 24px 22px;color:var(--creme);
   background:linear-gradient(180deg,transparent,rgba(40,6,16,.85));font-family:'Fraunces',serif;font-weight:900;font-size:1.8rem}
@@ -250,7 +250,7 @@ h2.titulo em{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose2
   background:url('assets/curso.webp') center 32%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 10px 30px rgba(0,0,0,.35))}
 .cursos .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,76px);align-items:center;margin-top:44px}
-.cursos .foto{border-radius:28px;overflow:clip;box-shadow:0 34px 70px rgba(0,0,0,.45)}
+.cursos .foto{border-radius:28px;overflow:clip;background:#f7ead9;box-shadow:0 34px 70px rgba(0,0,0,.45)}
 .cursos .foto img{width:100%;height:min(58vh,520px);object-fit:cover;will-change:transform;transform:scale(1.12)}
 .cursos h2.titulo{color:var(--creme)}
 .cursos .lead{color:rgba(255,247,236,.84)}
@@ -330,7 +330,7 @@ footer small{display:block;line-height:1.7}
   </h1>
   <div class="palco" id="palco" role="button" tabindex="0" aria-label="Arraste para trocar entre bolo e docinhos">
     <div class="sombra"></div>
-    <div class="troca" id="troca"><img id="hero-img" src="assets/bolo.webp" alt="Bolo decorado com rosas e cerejas da Doceria Família Portugal" width="984" height="966" fetchpriority="high"></div>
+    <div class="troca" id="troca"><img id="hero-img" src="assets/hero-bolo.webp" alt="Bolo decorado com rosas e cerejas da Doceria Família Portugal" width="984" height="966" fetchpriority="high"></div>
   </div>
   <div class="legenda">
     <p class="rotulo" id="rotulo">Bolos personalizados</p>
@@ -350,7 +350,7 @@ footer small{display:block;line-height:1.7}
 <div class="marquee" aria-hidden="true"><div class="trilho" id="mq"></div></div>
 
 <section id="bolos"><div class="cap bolos">
-  <div class="foto reveal"><img src="assets/bolo-detalhe.webp" alt="Detalhe de bolo decorado com rosas e cerejas" width="900" height="653" data-parallax="0.08">
+  <div class="foto reveal"><img src="assets/bolo-detalhe.webp" alt="Bolo vermelho com Happy Birthday dourado" width="960" height="1280" style="object-position:center 40%" data-parallax="0.08">
     <p class="selo">Priscilla Portugal — Bolos e Doces</p></div>
   <div>
     <p class="eyebrow reveal">Bolos personalizados</p>
@@ -373,13 +373,13 @@ footer small{display:block;line-height:1.7}
       <h2 class="titulo" style="margin-bottom:0">Docinhos que <em>somem</em> da mesa</h2>
     </div>
     <div class="htrilho" id="htrilho">
-      <article class="hcard tilt"><span class="num">01</span><img src="assets/mesa-detalhe.webp" alt="Bandejas de brigadeiros e docinhos em mesa de festa" width="1000" height="644">
+      <article class="hcard tilt"><span class="num">01</span><img src="assets/mesa-detalhe.webp" alt="Pirulitos e docinhos em suportes brancos de festa" width="1000" height="644">
         <div class="txt"><h3>Brigadeiros</h3><p>Os clássicos que não podem faltar, enrolados um a um para a sua festa.</p></div></article>
-      <article class="hcard tilt"><span class="num">02</span><img src="assets/curso-detalhe.webp" alt="Docinhos coloridos ao lado de bolo decorado" width="807" height="740">
-        <div class="txt"><h3>Docinhos em flor</h3><p>Coloridos, delicados e feitos para enfeitar a mesa antes de adoçar.</p></div></article>
-      <article class="hcard tilt"><span class="num">03</span><img src="assets/mesa-festa.webp" alt="Mesa de festa completa com bolo e docinhos" width="1280" height="608">
+      <article class="hcard tilt"><span class="num">02</span><img src="assets/curso-detalhe.webp" alt="Bolo de princesa branco e rosa" width="960" height="1280" style="object-position:center 34%">
+        <div class="txt"><h3>Bolos temáticos</h3><p>Do tema da festa ao mesversário, cada bolo nasce do seu pedido.</p></div></article>
+      <article class="hcard tilt"><span class="num">03</span><img src="assets/mesa-festa.webp" alt="Mesa de festa com pirulitos e docinhos em suportes brancos" width="1280" height="608">
         <div class="txt"><h3>Kit Festa</h3><p>Bolo e docinhos juntos, prontos para a comemoração. Peça pelo WhatsApp do Kit Festa.</p></div></article>
-      <article class="hcard tilt"><span class="num">04</span><img src="assets/curso.webp" alt="Confeiteira decorando bolo com manga de confeitar" width="1280" height="960">
+      <article class="hcard tilt"><span class="num">04</span><img src="assets/curso.webp" alt="Bolo branco com rosas vermelhas e topo dourado" width="960" height="1280" style="object-position:center 36%">
         <div class="txt"><h3>Cursos presenciais</h3><p>Aprenda confeitaria na prática, em Nova Iguaçu, com quem faz há 11 anos.</p></div></article>
     </div>
     <div class="hprog"><i id="hprog"></i></div>
@@ -387,7 +387,7 @@ footer small{display:block;line-height:1.7}
 </section>
 
 <section class="kit" id="kit-festa">
-  <div class="bg" data-parallax="0.12"><img src="assets/mesa-festa.webp" alt="Mesa de festa com bolo de cerejas e bandejas de docinhos" width="1280" height="608"></div>
+  <div class="bg" data-parallax="0.12"><img src="assets/mesa-festa.webp" alt="Mesa de festa com docinhos e pirulitos" width="1280" height="608"></div>
   <div class="cartao reveal">
     <p class="eyebrow" style="color:var(--ouro2)">Kit Festa</p>
     <h2>Festa pronta, <em>sem correria</em></h2>
@@ -401,17 +401,17 @@ footer small{display:block;line-height:1.7}
   <h2 class="titulo reveal d1" style="text-align:center">Três jeitos de <em>adoçar</em></h2>
   <div class="flips">
     <article class="flip reveal" tabindex="0" aria-label="Bolos personalizados, vire para saber mais"><div class="in">
-      <div class="face frente"><img src="assets/bolo-detalhe.webp" alt="Bolo decorado com rosas e cerejas"><p class="rot">Bolos<small>Passe o dedo para virar</small></p></div>
+      <div class="face frente"><img src="assets/bolo-detalhe.webp" alt="Bolo vermelho com Happy Birthday dourado" style="object-position:center 40%"><p class="rot">Bolos<small>Passe o dedo para virar</small></p></div>
       <div class="face verso"><h3>Bolos</h3><p>Personalizados para o tema da sua festa, com decoração artesanal feita à mão pela Priscilla Portugal.</p>
         <a href="https://wa.me/5521992476568?text=Quero+mais+informa%C3%A7%C3%B5es+sobre+Encomendas+Doceria" target="_blank" rel="noopener">Encomendar bolo</a></div>
     </div></article>
     <article class="flip reveal d1" tabindex="0" aria-label="Docinhos, vire para saber mais"><div class="in">
-      <div class="face frente"><img src="assets/mesa-detalhe.webp" alt="Bandejas de brigadeiros e docinhos"><p class="rot">Docinhos<small>Passe o dedo para virar</small></p></div>
+      <div class="face frente"><img src="assets/mesa-detalhe.webp" alt="Pirulitos e docinhos em suportes brancos de festa"><p class="rot">Docinhos<small>Passe o dedo para virar</small></p></div>
       <div class="face verso"><h3>Docinhos</h3><p>Brigadeiros e docinhos coloridos em formato de flor, em caixas e bandejas para a mesa da festa.</p>
         <a href="https://wa.me/5521992476568?text=Quero+mais+informa%C3%A7%C3%B5es+sobre+Encomendas+Doceria" target="_blank" rel="noopener">Encomendar docinhos</a></div>
     </div></article>
     <article class="flip reveal d2" tabindex="0" aria-label="Cursos presenciais, vire para saber mais"><div class="in">
-      <div class="face frente"><img src="assets/curso.webp" alt="Mãos decorando bolo em curso de confeitaria"><p class="rot">Cursos<small>Passe o dedo para virar</small></p></div>
+      <div class="face frente"><img src="assets/curso.webp" alt="Bolo branco com rosas vermelhas e topo dourado" style="object-position:center 36%"><p class="rot">Cursos<small>Passe o dedo para virar</small></p></div>
       <div class="face verso"><h3>Cursos</h3><p>Cursos presenciais de confeitaria em Nova Iguaçu, incluindo o curso de docinhos. Vagas pelo WhatsApp.</p>
         <a href="https://wa.me/5521992476568?text=Quero+mais+informa%C3%A7%C3%B5es+sobre+Encomendas+Doceria" target="_blank" rel="noopener">Garantir minha vaga</a></div>
     </div></article>
@@ -432,7 +432,7 @@ footer small{display:block;line-height:1.7}
       </ul>
       <a class="btn btn-ouro magnetico reveal d3" href="https://wa.me/5521992476568?text=Quero+mais+informa%C3%A7%C3%B5es+sobre+Encomendas+Doceria" target="_blank" rel="noopener">Quero uma vaga</a>
     </div>
-    <div class="foto reveal d1"><img src="assets/curso.webp" alt="Confeiteira decorando bolo com manga de confeitar em curso presencial" width="1280" height="960" data-parallax="0.07"></div>
+    <div class="foto reveal d1"><img src="assets/curso.webp" alt="Bolo branco com rosas vermelhas decorado à mão" width="960" height="1280" style="object-position:center 36%" data-parallax="0.07"></div>
   </div>
 </div></section>
 
@@ -503,8 +503,8 @@ const seq=itens.map(t=>`<span>${t} <b>·</b></span>`).join('');$('#mq').innerHTM
 /* HERO arrastável: bolo <-> docinhos */
 const hero=$('.hero'),palco=$('#palco'),troca=$('#troca'),img=$('#hero-img'),rotulo=$('#rotulo');
 const estados=[
- {src:'assets/bolo.webp',alt:'Bolo decorado com rosas e cerejas da Doceria Família Portugal',rot:'Bolos personalizados'},
- {src:'assets/docinhos.webp',alt:'Caixa de brigadeiros e docinhos coloridos em formato de flor',rot:'Docinhos & brigadeiros'}];
+ {src:'assets/hero-bolo.webp',alt:'Bolo decorado com rosas e cerejas da Doceria Família Portugal',rot:'Bolos personalizados'},
+ {src:'assets/hero-docinhos.webp',alt:'Caixa de brigadeiros e docinhos coloridos em formato de flor',rot:'Docinhos & brigadeiros'}];
 let atual=0,trocando=false;
 const letras='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
 function scramble(el,texto){
