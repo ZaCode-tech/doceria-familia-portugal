@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://zacode-tech.github.io/doceria-familia-portugal/sitemap.xml
+Disallow: /
